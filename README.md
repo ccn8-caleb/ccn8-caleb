@@ -3,7 +3,12 @@
 <p>DevOps Engineer in Tokyo, studying Japanese. I work in Terraform and Kubernetes and build tools in Go, Python and Bash.</p>
 
 <p>
-  <a href="https://concatn8.com"><img alt="Portfolio: concatn8.com" src="https://img.shields.io/badge/Portfolio-concatn8.com-84cc16?style=for-the-badge&labelColor=1e2a0f"></a>
+  <a href="https://concatn8.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg">
+      <img alt="concatn8 portfolio" src="assets/portfolio-light.svg" height="40">
+    </picture>
+  </a>
 </p>
 
 <p>
