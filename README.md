@@ -6,7 +6,7 @@
   <a href="https://concatn8.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg">
-      <img alt="concatn8 portfolio" src="assets/portfolio-light.svg" height="40">
+      <img alt="Portfolio: concatn8.com" src="assets/portfolio-light.svg" height="40">
     </picture>
   </a>
 </p>
