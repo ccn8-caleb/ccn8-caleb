@@ -3,8 +3,9 @@
 
 <a href="https://concatn8.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Caleb Wallace, Platform / Cloud Engineer · Tokyo, Japan. Building systems that connect people with each other, with opportunity, and with brighter futures." src="assets/hero-light.svg" width="100%"></picture></a>
 
+<p><a href="https://www.linkedin.com/in/calebmwallace/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg"><img alt="Looking for a full-time role in Japan. Reach me on LinkedIn." src="assets/status-light.svg"></picture></a></p>
+
 <p>
-  <a href="https://www.linkedin.com/in/calebmwallace/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg"><img alt="Looking for a full-time role in Japan. Reach me on LinkedIn." src="assets/status-light.svg"></picture></a><br>
   <a href="https://concatn8.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img alt="View the portfolio" src="assets/button-portfolio-light.svg"></picture></a>
   <a href="https://concatn8.com/cloud/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-cloud-dark.svg"><img alt="See my cloud work" src="assets/button-cloud-light.svg"></picture></a>
   <a href="https://www.linkedin.com/in/calebmwallace/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img alt="LinkedIn" src="assets/button-linkedin-light.svg"></picture></a>
@@ -29,4 +30,4 @@
   <a href="https://github.com/ccn8-caleb/shaberi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-shaberi-dark.svg"><img alt="Shaberi: Shadow everyday Japanese phrases and get scored on words, pitch accent and rhythm, with arcade mini-games to keep you speaking." src="assets/project-shaberi-light.svg" width="49%"></picture></a>
 </p>
 
-<p><a href="https://concatn8.com/">The full story, case studies and roadmap are on concatn8.com →</a></p>
+<p><a href="https://concatn8.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img alt="The full story, case studies and roadmap are on concatn8.com →" src="assets/link-portfolio-light.svg"></picture></a></p>
