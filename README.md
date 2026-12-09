@@ -1,5 +1,5 @@
-<!-- Generated from concatn8.com's content by `go run . profile` in
-     github.com/ccn8-caleb/concatn8.com. Edit the content there and regenerate; edits here are overwritten. -->
+<!-- Generated from concatn8.com's content (github.com/ccn8-caleb/concatn8.com, `go run . profile`)
+     after each deployment of the site. Edit the content there; edits here are overwritten. -->
 
 <a href="https://concatn8.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Caleb Wallace, Platform / Cloud Engineer · Tokyo, Japan. Building systems that connect people with each other, with opportunity, and with brighter futures." src="assets/hero-light.svg" width="100%"></picture></a>
 
