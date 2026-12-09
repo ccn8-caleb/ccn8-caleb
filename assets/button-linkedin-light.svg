@@ -10,5 +10,5 @@
 <path id="t6" d="M0.9 0L0.9 -1.3L2.1 -1.3L2.1 -9L0.9 -9L0.9 -10.3L4.9 -10.3L4.9 -9L3.7 -9L3.7 -1.3L4.9 -1.3L4.9 0L0.9 0Z"/>
 </defs>
 <rect x="0.5" y="0.5" width="95" height="39" rx="8.5" fill="#ffffff" stroke="#e3e4e8"/>
-<g fill="#1d1f24"><use href="#t0" x="17" y="25.5"/><use href="#t1" x="25.1" y="25.5"/><use href="#t2" x="29.2" y="25.5"/><use href="#t3" x="38.1" y="25.5"/><use href="#t4" x="46.3" y="25.5"/><use href="#t5" x="54.9" y="25.5"/><use href="#t6" x="63.7" y="25.5"/><use href="#t2" x="69.5" y="25.5"/></g>
+<g fill="#1d1f24"><use href="#t0" x="17" y="26"/><use href="#t1" x="25.1" y="26"/><use href="#t2" x="29.2" y="26"/><use href="#t3" x="38.1" y="26"/><use href="#t4" x="46.3" y="26"/><use href="#t5" x="54.9" y="26"/><use href="#t6" x="63.7" y="26"/><use href="#t2" x="69.5" y="26"/></g>
 </svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="284" viewBox="0 0 880 284" role="img" aria-label="Caleb Wallace: Platform / Cloud Engineer · Tokyo, Japan. Building systems that connect people with each other, with opportunity, and with brighter futures.">
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="284" viewBox="0 0 846 284" role="img" aria-label="Caleb Wallace: Platform / Cloud Engineer · Tokyo, Japan. Building systems that connect people with each other, with opportunity, and with brighter futures.">
 <title>Caleb Wallace: Platform / Cloud Engineer · Tokyo, Japan. Building systems that connect people with each other, with opportunity, and with brighter futures.</title>
 <defs>
 <linearGradient id="rule" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#a3e635"/><stop offset="0.65" stop-color="#b69cff"/><stop offset="1" stop-color="#e3b65f"/></linearGradient>
-<clipPath id="round"><rect width="880" height="284" rx="12"/></clipPath>
+<clipPath id="round"><rect width="846" height="284" rx="12"/></clipPath>
 <radialGradient id="g1" cx="0.3" cy="0.45" r="0.45"><stop offset="0" stop-color="rgb(163,230,53)"/><stop offset="1" stop-color="rgb(163,230,53)" stop-opacity="0"/></radialGradient>
 <radialGradient id="g2" cx="0.72" cy="0.6" r="0.45"><stop offset="0" stop-color="rgb(167,139,250)"/><stop offset="1" stop-color="rgb(167,139,250)" stop-opacity="0"/></radialGradient>
 <path id="t0" d="M14.7 -4.8Q14.6 -3.3 13.6 -2.1Q12.7 -1 11.1 -0.3Q9.6 0.3 7.7 0.3Q5.6 0.3 4 -0.4Q2.4 -1.2 1.5 -2.6Q0.6 -3.9 0.6 -5.7Q0.6 -7.5 1.5 -8.9Q2.4 -10.2 4 -11Q5.6 -11.8 7.7 -11.8Q9.6 -11.8 11.1 -11.1Q12.7 -10.5 13.6 -9.3Q14.6 -8.1 14.7 -6.6L10.7 -6.6Q10.5 -7.6 9.7 -8.2Q8.9 -8.7 7.7 -8.7Q6.3 -8.7 5.5 -7.9Q4.7 -7.2 4.7 -5.7Q4.7 -4.3 5.5 -3.5Q6.3 -2.7 7.7 -2.7Q8.9 -2.7 9.7 -3.3Q10.5 -3.9 10.7 -4.8L14.7 -4.8Z"/>
@@ -63,11 +63,11 @@
 <path id="t55" d="M1.5 0L1.5 -2.1L3.6 -2.1L3.6 0L1.5 0Z"/>
 </defs>
 <g clip-path="url(#round)">
-<rect width="880" height="284" fill="#13151a"/>
-<rect width="880" height="3" fill="url(#rule)"/>
+<rect width="846" height="284" fill="#13151a"/>
+<rect width="846" height="3" fill="url(#rule)"/>
 </g>
-<rect x="0.5" y="0.5" width="879" height="283" rx="11.5" fill="none" stroke="#2a2e38"/>
-<g clip-path="url(#round)"><rect y="3" width="880" height="281" fill="url(#g1)" opacity="0.09"/><rect y="3" width="880" height="281" fill="url(#g2)" opacity="0.12"/></g>
+<rect x="0.5" y="0.5" width="845" height="283" rx="11.5" fill="none" stroke="#2a2e38"/>
+<g clip-path="url(#round)"><rect y="3" width="846" height="281" fill="url(#g1)" opacity="0.09"/><rect y="3" width="846" height="281" fill="url(#g2)" opacity="0.12"/></g>
 <g fill="#e6e7eb"><use href="#t0" x="44" y="58"/><use href="#t1" x="58.8" y="58"/><use href="#t2" x="74.2" y="58"/><use href="#t0" x="89.6" y="58"/><use href="#t3" x="104.4" y="58"/></g>
 <rect x="121.7" y="49" width="10.8" height="3.6" rx="1" fill="#b69cff"/>
 <rect x="125.3" y="45.4" width="3.6" height="10.8" rx="1" fill="#b69cff"/>

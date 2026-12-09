@@ -15,5 +15,5 @@
 <path id="t10" d="M1 0L1 -10.8L3.1 -10.8L3.1 0L1 0Z"/>
 </defs>
 <rect width="163" height="40" rx="9" fill="url(#lime)"/>
-<g fill="#172505"><use href="#t0" x="17" y="25.5"/><use href="#t1" x="26.5" y="25.5"/><use href="#t2" x="30.8" y="25.5"/><use href="#t3" x="39.5" y="25.5"/><use href="#t4" x="55.2" y="25.5"/><use href="#t5" x="61.1" y="25.5"/><use href="#t2" x="70" y="25.5"/><use href="#t6" x="82" y="25.5"/><use href="#t7" x="90.9" y="25.5"/><use href="#t8" x="99.9" y="25.5"/><use href="#t4" x="107.3" y="25.5"/><use href="#t9" x="113.1" y="25.5"/><use href="#t7" x="118.9" y="25.5"/><use href="#t10" x="127.9" y="25.5"/><use href="#t1" x="132.1" y="25.5"/><use href="#t7" x="136.4" y="25.5"/></g>
+<g fill="#172505"><use href="#t0" x="17" y="26"/><use href="#t1" x="26.5" y="26"/><use href="#t2" x="30.8" y="26"/><use href="#t3" x="39.5" y="26"/><use href="#t4" x="55.2" y="26"/><use href="#t5" x="61.1" y="26"/><use href="#t2" x="70" y="26"/><use href="#t6" x="82" y="26"/><use href="#t7" x="90.9" y="26"/><use href="#t8" x="99.9" y="26"/><use href="#t4" x="107.3" y="26"/><use href="#t9" x="113.1" y="26"/><use href="#t7" x="118.9" y="26"/><use href="#t10" x="127.9" y="26"/><use href="#t1" x="132.1" y="26"/><use href="#t7" x="136.4" y="26"/></g>
 </svg>

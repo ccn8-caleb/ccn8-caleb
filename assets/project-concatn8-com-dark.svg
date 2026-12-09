@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="434" height="62" viewBox="0 0 434 62" role="img" aria-label="concatn8.com (ccn8-caleb/concatn8.com)">
+<svg xmlns="http://www.w3.org/2000/svg" width="419" height="62" viewBox="0 0 419 62" role="img" aria-label="concatn8.com (ccn8-caleb/concatn8.com)">
 <title>concatn8.com (ccn8-caleb/concatn8.com)</title>
 <defs>
-<clipPath id="round"><rect width="434" height="62" rx="10"/></clipPath>
+<clipPath id="round"><rect width="419" height="62" rx="10"/></clipPath>
 <path id="t0" d="M11.1 -3.6Q10.9 -2.5 10.2 -1.6Q9.5 -0.7 8.3 -0.2Q7.2 0.2 5.8 0.2Q4.2 0.2 3 -0.3Q1.8 -0.9 1.1 -1.9Q0.4 -2.9 0.4 -4.3Q0.4 -5.6 1.1 -6.6Q1.8 -7.7 3 -8.2Q4.2 -8.8 5.8 -8.8Q7.2 -8.8 8.3 -8.3Q9.5 -7.8 10.2 -7Q10.9 -6.1 11.1 -5L8 -5Q7.8 -5.7 7.2 -6.1Q6.6 -6.5 5.8 -6.5Q4.8 -6.5 4.1 -6Q3.5 -5.4 3.5 -4.3Q3.5 -3.2 4.1 -2.6Q4.8 -2 5.8 -2Q6.6 -2 7.2 -2.5Q7.8 -2.9 8 -3.6L11.1 -3.6Z"/>
 <path id="t1" d="M5.9 0.2Q4.3 0.2 3 -0.3Q1.8 -0.9 1.1 -1.9Q0.4 -2.9 0.4 -4.3Q0.4 -5.6 1.1 -6.7Q1.8 -7.7 3 -8.2Q4.3 -8.8 5.9 -8.8Q7.6 -8.8 8.8 -8.2Q10 -7.7 10.7 -6.7Q11.4 -5.6 11.4 -4.3Q11.4 -2.9 10.7 -1.9Q10 -0.9 8.8 -0.3Q7.6 0.2 5.9 0.2ZM5.9 -2Q7.1 -2 7.7 -2.6Q8.3 -3.2 8.3 -4.3Q8.3 -5.3 7.7 -5.9Q7.1 -6.5 5.9 -6.5Q4.8 -6.5 4.2 -5.9Q3.5 -5.3 3.5 -4.3Q3.5 -3.2 4.2 -2.6Q4.8 -2 5.9 -2Z"/>
 <path id="t2" d="M0.4 -8.6L3.5 -8.6L3.8 -6.8Q4.4 -7.8 5.2 -8.3Q6.1 -8.8 7.2 -8.8Q9.1 -8.8 10.1 -7.7Q11.1 -6.6 11.1 -4.8L11.1 0L8 0L8 -4.3Q8 -5.3 7.5 -5.8Q7.1 -6.3 6.1 -6.3Q5.2 -6.3 4.6 -5.7Q4.1 -5.1 4.1 -4.1L4.1 0L1 0L1 -5.6L0.4 -8.6Z"/>
@@ -28,10 +28,10 @@
 <path id="t23" d="M2.3 0L0.1 -6.1L1.9 -6.1L3.3 -1.9L3.3 -1.9L4.8 -6.1L6.3 -6.1L4.1 0L2.3 0Z"/>
 <path id="t24" d="M3.5 0.1Q2.6 0.1 1.9 -0.2Q1.3 -0.6 0.9 -1.3Q0.5 -1.9 0.5 -2.9L0.5 -3.2Q0.5 -4.2 0.9 -4.9Q1.3 -5.5 2 -5.9Q2.7 -6.3 3.5 -6.3L3.7 -6.3Q4.5 -6.3 5.1 -5.9Q5.8 -5.6 6.1 -5Q6.4 -4.4 6.4 -3.6L6.4 -2.9L2.3 -2.9Q2.3 -2 2.6 -1.5Q2.9 -1 3.6 -1Q4.2 -1 4.5 -1.3Q4.9 -1.6 4.9 -2.3L6.4 -2.3Q6.4 -1.6 6.1 -1Q5.7 -0.5 5.1 -0.2Q4.4 0.1 3.6 0.1L3.5 0.1ZM2.3 -3.7L4.8 -3.7Q4.8 -4.5 4.5 -4.8Q4.1 -5.2 3.6 -5.2Q3 -5.2 2.7 -4.8Q2.3 -4.4 2.3 -3.7Z"/>
 </defs>
-<g clip-path="url(#round)"><rect width="434" height="62" fill="#1a1d24"/><rect width="4" height="62" fill="#a3e635"/></g>
-<rect x="0.5" y="0.5" width="433" height="61" rx="9.5" fill="none" stroke="#2a2e38"/>
+<g clip-path="url(#round)"><rect width="419" height="62" fill="#1a1d24"/><rect width="4" height="62" fill="#a3e635"/></g>
+<rect x="0.5" y="0.5" width="418" height="61" rx="9.5" fill="none" stroke="#2a2e38"/>
 <g fill="#e6e7eb"><use href="#t0" x="20" y="27"/><use href="#t1" x="31.3" y="27"/><use href="#t2" x="42.9" y="27"/><use href="#t0" x="54.6" y="27"/><use href="#t3" x="65.9" y="27"/><use href="#t4" x="78.2" y="27"/><use href="#t2" x="87" y="27"/><use href="#t5" x="98.7" y="27"/><use href="#t6" x="112" y="27"/><use href="#t0" x="116.2" y="27"/><use href="#t1" x="127.5" y="27"/><use href="#t7" x="139.2" y="27"/></g>
 <g fill="#9aa0ad"><use href="#t8" x="20" y="46"/><use href="#t8" x="27.2" y="46"/><use href="#t9" x="34.4" y="46"/><use href="#t10" x="42.2" y="46"/><use href="#t11" x="50.2" y="46"/><use href="#t8" x="55.1" y="46"/><use href="#t12" x="62.3" y="46"/><use href="#t13" x="70.1" y="46"/><use href="#t14" x="73.5" y="46"/><use href="#t15" x="80.9" y="46"/><use href="#t16" x="88.2" y="46"/><use href="#t8" x="96" y="46"/><use href="#t17" x="103.2" y="46"/><use href="#t9" x="110.8" y="46"/><use href="#t8" x="118.6" y="46"/><use href="#t12" x="125.8" y="46"/><use href="#t18" x="133.5" y="46"/><use href="#t9" x="138.4" y="46"/><use href="#t10" x="146.1" y="46"/><use href="#t19" x="154.1" y="46"/><use href="#t8" x="157.4" y="46"/><use href="#t17" x="164.6" y="46"/><use href="#t20" x="172.3" y="46"/></g>
-<rect x="376.7" y="20" width="41.3" height="22" rx="11" fill="#1e2a0f"/>
-<g fill="#a3e635"><use href="#t21" x="385.7" y="35.5"/><use href="#t22" x="392.2" y="35.5"/><use href="#t23" x="395.5" y="35.5"/><use href="#t24" x="402" y="35.5"/></g>
+<rect x="361.7" y="20" width="41.3" height="22" rx="11" fill="#1e2a0f"/>
+<g fill="#a3e635"><use href="#t21" x="370.7" y="36"/><use href="#t22" x="377.2" y="36"/><use href="#t23" x="380.5" y="36"/><use href="#t24" x="387" y="36"/></g>
 </svg>
